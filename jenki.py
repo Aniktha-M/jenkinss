@@ -1,4 +1,4 @@
-.import sys
+import sys
 
 if len(sys.argv) == 6:
     marks = list(map(float, sys.argv[1:6]))
